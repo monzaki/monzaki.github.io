@@ -7,15 +7,15 @@
 <meta name="description" content="Monzaki bağımsız mobil oyun geliştiricisi. Neon Maze: Glitch ve diğer oyunlar.">
 <meta property="og:title" content="Neon Maze: Glitch · Monzaki">
 <meta property="og:description" content="100 bölümlük neon labirent oyunu. Gizli kapılar, glitch tuzakları ve düşmanlar.">
-<meta property="og:image" content="https://monzaki.github.io/img/feature.jpg">
-<link rel="icon" href="img/icon.png">
+<meta property="og:image" content="https://monzaki.github.io/feature.jpg">
+<link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="wide">
 
   <header class="top">
-    <a class="brand" href="./"><img src="img/icon.png" alt="" width="40" height="40"><span>MON<b>ZAKI</b></span></a>
+    <a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40"><span>MON<b>ZAKI</b></span></a>
     <nav class="langs">
       <button data-set-lang="tr">TR</button>
       <button data-set-lang="en">EN</button>
@@ -23,9 +23,9 @@
   </header>
 
   <section class="hero">
-    <img class="hero-art" src="img/feature.jpg" alt="Neon Maze: Glitch" width="1024" height="500">
+    <img class="hero-art" src="feature.jpg" alt="Neon Maze: Glitch" width="1024" height="500">
     <div class="hero-body">
-      <img class="hero-icon" src="img/icon.png" alt="" width="96" height="96">
+      <img class="hero-icon" src="icon.png" alt="" width="96" height="96">
       <div>
         <h1 data-tr="Işıklı Labirent: <span>Glitch</span>" data-en="Neon Maze: <span>Glitch</span>">Işıklı Labirent: <span>Glitch</span></h1>
         <p class="sub" data-tr="Neon labirentlerde yarış! 100 bölüm, gizli kapılar, glitch tuzakları ve düşmanlar."
@@ -93,7 +93,7 @@ function setLang(l) {
   if (PLAY_LIVE) {
     document.getElementById('playLabel').textContent = l === 'tr' ? 'İndir' : 'Google Play';
   }
-  [...track.children].forEach((img, i) => { img.src = 'img/' + l + '_' + (i + 1) + '.jpg'; });
+  [...track.children].forEach((img, i) => { img.src = '' + l + '_' + (i + 1) + '.jpg'; });
   document.querySelectorAll('[data-set-lang]').forEach(b => b.classList.toggle('on', b.dataset.setLang === l));
 }
 
