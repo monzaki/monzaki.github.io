@@ -14,3 +14,47 @@ a{color:var(--cyan)}
 .lang a{padding:4px 12px;border:1px solid rgba(255,43,214,.5);border-radius:999px;text-decoration:none;color:var(--pink);font-size:.9rem}
 footer{margin-top:56px;color:var(--dim);font-size:.85rem;border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
 ul{padding-left:1.2em}
+
+/* ---- Ana sayfa (v2) ---- */
+main.wide{max-width:1040px;padding-top:20px}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.06em;font-size:1.25rem;color:var(--cyan)}
+.brand img{border-radius:10px;box-shadow:0 0 14px rgba(0,242,255,.4)}
+.brand b{color:var(--pink)}
+.langs{display:flex;gap:6px}
+.langs button{background:none;border:1px solid rgba(255,43,214,.5);color:var(--pink);border-radius:999px;padding:4px 12px;font-weight:700;cursor:pointer}
+.langs button.on{background:var(--pink);color:#12001a}
+.hero{background:var(--panel);border:1px solid rgba(0,242,255,.35);border-radius:18px;overflow:hidden;box-shadow:0 0 40px rgba(0,242,255,.12)}
+.hero-art{display:block;width:100%;height:auto}
+.hero-body{display:flex;gap:20px;align-items:center;padding:22px 26px 26px}
+.hero-icon{border-radius:22px;flex:none;box-shadow:0 0 22px rgba(255,43,214,.45)}
+.hero h1{font-size:2rem;margin:0}
+.hero .sub{margin:6px 0 16px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:12px;text-decoration:none;font-weight:700;line-height:1.15;transition:transform .15s,box-shadow .15s}
+.btn small{display:block;font-size:.72rem;font-weight:600;opacity:.85}
+.btn b{font-size:1.05rem}
+.btn:hover{transform:translateY(-2px)}
+.btn.play{background:linear-gradient(135deg,var(--cyan),#00a6ff);color:#001018;box-shadow:0 0 20px rgba(0,242,255,.45)}
+.btn.play.soon{filter:saturate(.35) brightness(.85);pointer-events:none;box-shadow:none}
+.btn.beta{border:2px solid var(--pink);color:var(--pink);box-shadow:0 0 16px rgba(255,43,214,.3)}
+.slider{position:relative;margin:30px 0 8px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:16px;border:1px solid rgba(255,43,214,.4);box-shadow:0 0 30px rgba(255,43,214,.15)}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:auto;scroll-snap-align:start;display:block}
+.arrow{position:absolute;top:50%;transform:translateY(-70%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,242,255,.6);background:rgba(7,2,15,.7);color:var(--cyan);font-size:1.8rem;line-height:1;cursor:pointer}
+.arrow.prev{left:12px}.arrow.next{right:12px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.25);cursor:pointer;padding:0}
+.dots button.on{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:26px 0}
+.feat{background:var(--panel);border:1px solid rgba(0,242,255,.25);border-radius:14px;padding:16px 18px}
+.feat i{font-style:normal;font-size:1.6rem;color:var(--pink)}
+.feat h3{margin:.3em 0 .2em;color:var(--cyan)}
+.feat p{margin:0;color:var(--dim);font-size:.95rem}
+@media (max-width:620px){
+  .hero-body{flex-direction:column;align-items:flex-start;padding:18px}
+  .hero-icon{width:72px;height:72px}
+  .hero h1{font-size:1.6rem}
+  .arrow{display:none}
+}

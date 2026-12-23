@@ -4,27 +4,121 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monzaki · Mobil Oyunlar</title>
-<meta name="description" content="Monzaki bağımsız mobil oyun geliştiricisi. Neon Maze ve diğer oyunlar.">
+<meta name="description" content="Monzaki bağımsız mobil oyun geliştiricisi. Neon Maze: Glitch ve diğer oyunlar.">
+<meta property="og:title" content="Neon Maze: Glitch · Monzaki">
+<meta property="og:description" content="100 bölümlük neon labirent oyunu. Gizli kapılar, glitch tuzakları ve düşmanlar.">
+<meta property="og:image" content="https://monzaki.github.io/img/feature.jpg">
+<link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>MON<span>ZAKI</span></h1>
-  <p class="sub">Bağımsız mobil oyun geliştiricisi · Independent mobile game developer</p>
+<main class="wide">
 
-  <div class="card">
-    <h2>Neon Maze</h2>
-    <p>Neon ışıklı, retro havalı 100 bölümlük labirent oyunu. Kare, altıgen, zikzak ve daire sektörleri; gizli kapılar, glitch tuzakları, anahtarlar ve düşmanlar.</p>
-    <p>A neon, retro-styled maze game with 100 levels across square, hex, zigzag and circular sectors.</p>
-    <p><a href="neon-maze-gizlilik.html">Gizlilik Politikası / Privacy Policy</a></p>
-  </div>
+  <header class="top">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="40" height="40"><span>MON<b>ZAKI</b></span></a>
+    <nav class="langs">
+      <button data-set-lang="tr">TR</button>
+      <button data-set-lang="en">EN</button>
+    </nav>
+  </header>
 
-  <div class="card">
-    <h2>İletişim · Contact</h2>
+  <section class="hero">
+    <img class="hero-art" src="img/feature.jpg" alt="Neon Maze: Glitch" width="1024" height="500">
+    <div class="hero-body">
+      <img class="hero-icon" src="img/icon.png" alt="" width="96" height="96">
+      <div>
+        <h1 data-tr="Işıklı Labirent: <span>Glitch</span>" data-en="Neon Maze: <span>Glitch</span>">Işıklı Labirent: <span>Glitch</span></h1>
+        <p class="sub" data-tr="Neon labirentlerde yarış! 100 bölüm, gizli kapılar, glitch tuzakları ve düşmanlar."
+           data-en="Race through neon mazes! 100 levels, secret doors, glitch traps and enemies.">Neon labirentlerde yarış! 100 bölüm, gizli kapılar, glitch tuzakları ve düşmanlar.</p>
+        <div class="buttons">
+          <a class="btn play" id="playBtn" href="https://play.google.com/store/apps/details?id=com.monzaki.neonmaze" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+            <span><small data-tr="Google Play'de" data-en="Get it on">Google Play'de</small><b id="playLabel" data-tr="Yakında" data-en="Coming soon">Yakında</b></span>
+          </a>
+          <a class="btn beta" href="https://groups.google.com/g/neon-maze-test" target="_blank" rel="noopener">
+            <span><small data-tr="Ücretsiz" data-en="Free">Ücretsiz</small><b data-tr="Beta testine katıl" data-en="Join the beta">Beta testine katıl</b></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slider" aria-label="Ekran görüntüleri">
+    <div class="track" id="track"></div>
+    <button class="arrow prev" id="prev" aria-label="Önceki">‹</button>
+    <button class="arrow next" id="next" aria-label="Sonraki">›</button>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section class="features">
+    <div class="feat"><i>▦</i><h3 data-tr="100 bölüm, 4 sektör" data-en="100 levels, 4 sectors">100 bölüm, 4 sektör</h3><p data-tr="Kare, altıgen, zikzak ve daire labirentler. Her bölüm biraz daha büyük." data-en="Square, hex, zigzag and circular mazes. Every level a little bigger.">Kare, altıgen, zikzak ve daire labirentler. Her bölüm biraz daha büyük.</p></div>
+    <div class="feat"><i>⌁</i><h3 data-tr="Gizli kapılar ve glitch" data-en="Secret doors &amp; glitches">Gizli kapılar ve glitch</h3><p data-tr="Sahte duvarlardan kestirme bul, ama yanlış kapı labirenti bozar." data-en="Find shortcuts through fake walls, but the wrong door breaks the maze.">Sahte duvarlardan kestirme bul, ama yanlış kapı labirenti bozar.</p></div>
+    <div class="feat"><i>✦</i><h3 data-tr="Güçlendirme kartları" data-en="Power-up cards">Güçlendirme kartları</h3><p data-tr="Her bölümden sonra hız, kalkan, pusula ya da uzun ışık izi seç." data-en="After each level pick speed, shields, compasses or a longer light trail.">Her bölümden sonra hız, kalkan, pusula ya da uzun ışık izi seç.</p></div>
+    <div class="feat"><i>♫</i><h3 data-tr="Synthwave müzik" data-en="Synthwave music">Synthwave müzik</h3><p data-tr="Her sektörün kendi parçası var. Süre azaldıkça tempo hızlanıyor." data-en="Every sector has its own track. The tempo rises as time runs out.">Her sektörün kendi parçası var. Süre azaldıkça tempo hızlanıyor.</p></div>
+  </section>
+
+  <section class="card">
+    <h2 data-tr="İletişim" data-en="Contact">İletişim</h2>
     <p><a href="mailto:oyunaksiyonclup@gmail.com">oyunaksiyonclup@gmail.com</a></p>
-  </div>
+    <p><a href="neon-maze-gizlilik.html" data-tr="Neon Maze Gizlilik Politikası" data-en="Neon Maze Privacy Policy">Neon Maze Gizlilik Politikası</a></p>
+  </section>
 
   <footer>© 2026 Monzaki</footer>
 </main>
+
+<script>
+// Oyun Google Play'de herkese açılınca bunu true yap: buton "İndir" olur.
+const PLAY_LIVE = false;
+
+const SHOTS = 6;
+let lang = 'tr', cur = 0, timer = null;
+const track = document.getElementById('track'), dots = document.getElementById('dots');
+
+for (let i = 1; i <= SHOTS; i++) {
+  const img = document.createElement('img');
+  img.loading = i === 1 ? 'eager' : 'lazy';
+  img.width = 1280; img.height = 720; img.alt = '';
+  track.appendChild(img);
+  const d = document.createElement('button');
+  d.setAttribute('aria-label', String(i));
+  d.onclick = () => { go(i - 1); restart(); };
+  dots.appendChild(d);
+}
+
+function setLang(l) {
+  lang = l;
+  try { localStorage.setItem('mz_lang', l); } catch (e) {}
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-' + l + ']').forEach(el => { el.innerHTML = el.getAttribute('data-' + l); });
+  if (PLAY_LIVE) {
+    document.getElementById('playLabel').textContent = l === 'tr' ? 'İndir' : 'Google Play';
+  }
+  [...track.children].forEach((img, i) => { img.src = 'img/' + l + '_' + (i + 1) + '.jpg'; });
+  document.querySelectorAll('[data-set-lang]').forEach(b => b.classList.toggle('on', b.dataset.setLang === l));
+}
+
+function go(i) {
+  cur = (i + SHOTS) % SHOTS;
+  track.scrollTo({ left: track.clientWidth * cur, behavior: 'smooth' });
+  [...dots.children].forEach((d, k) => d.classList.toggle('on', k === cur));
+}
+function restart() { clearInterval(timer); timer = setInterval(() => go(cur + 1), 4500); }
+
+document.getElementById('prev').onclick = () => { go(cur - 1); restart(); };
+document.getElementById('next').onclick = () => { go(cur + 1); restart(); };
+track.addEventListener('scroll', () => {
+  const i = Math.round(track.scrollLeft / track.clientWidth);
+  if (i !== cur) { cur = i; [...dots.children].forEach((d, k) => d.classList.toggle('on', k === cur)); }
+}, { passive: true });
+track.addEventListener('pointerdown', restart);
+document.querySelectorAll('[data-set-lang]').forEach(b => b.onclick = () => setLang(b.dataset.setLang));
+
+if (!PLAY_LIVE) document.getElementById('playBtn').classList.add('soon');
+
+let saved = null;
+try { saved = localStorage.getItem('mz_lang'); } catch (e) {}
+setLang(saved || ((navigator.language || 'tr').toLowerCase().startsWith('tr') ? 'tr' : 'en'));
+go(0); restart();
+</script>
 </body>
 </html>
